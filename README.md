@@ -33,8 +33,8 @@ This project analyzes air quality data for **23,463 cities in 175 countries**. I
 
 | File | Description |
 |---|---|
-| `Global_Air_pollution_Analysis.ipynb` | Complete Google Colab notebook (Assignments 2–5) |
-| `Global_Air_Pollution_Final_Report.docx` | Final capstone report |
+| `Global_Air_pollution_Analysis.ipynb` | Complete Google Colab notebook
+| `Global_Air_Pollution_.docx
 | `README.md` | This file |
 
 ---
